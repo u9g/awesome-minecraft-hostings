@@ -44,6 +44,7 @@ Managed Minecraft server hosting with one-click setup, modpack installers, and g
 | ![BisectHosting](https://img.shields.io/badge/BisectHosting-00A86B?logoColor=white) **BisectHosting** | $2.99/month | One-click modpack install, 1000+ modpacks, 24/7 support | [Visit](https://bisecthosting.com/) |
 | ![Bloom.host](https://img.shields.io/badge/Bloom.host-FF69B4?logoColor=white) **Bloom.host** | $10/month | Split servers, Pterodactyl, Ryzen 9, performance mods | [Visit](https://bloom.host/) |
 | ![CloudNord](https://img.shields.io/badge/CloudNord-00A8FF?logoColor=white) **CloudNord** | $2.78/month | Asia-optimized, NVMe SSD, DDoS protection | [Visit](https://cloudnord.net/) |
+| ![CoalHost](https://img.shields.io/badge/CoalHost-EA580C?logoColor=white) **CoalHost** | €2/month | One-click modpack installs (CurseForge + Modrinth), 6 regions, automatic backups | [Visit](https://coalhosting.com/) |
 | ![Cosmic Host](https://img.shields.io/badge/Cosmic_Host-9B59B6?logoColor=white) **Cosmic Host** | $6/month | Ryzen 9 9950X, NVMe Gen5, DDoS protection | [Visit](https://cosmic-host.com/) |
 | ![CreeperCastle](https://img.shields.io/badge/CreeperCastle-9B59B6?logoColor=white) **CreeperCastle** | ₹67/month | India-based, DDoS protection, 24/7 support | [Visit](https://creepercastle.cloud/) |
 | ![CreeperCloud](https://img.shields.io/badge/CreeperCloud-7289DA?logoColor=white) **CreeperCloud** | Lifetime | One-time payment, lifetime hosting, premium hardware | [Visit](https://creepercloud.io/) |
